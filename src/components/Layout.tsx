@@ -2,7 +2,7 @@ import { useState, type ComponentType } from 'react';
 import { NavLink, Outlet, useLocation } from 'react-router-dom';
 import {
   Activity, BarChart3, BookOpen, Bot, BriefcaseBusiness, CalendarDays, CheckSquare, Cpu, FlaskConical,
-  Globe2, GraduationCap, LayoutDashboard, Menu, Newspaper, Plus, Settings, Sparkles, Target, Trophy, X,
+  Globe2, GraduationCap, LayoutDashboard, Menu, Newspaper, Plus, Rocket, Settings, Sparkles, Target, Trophy, X,
 } from 'lucide-react';
 import { useData } from '../lib/store';
 import { cx, localISO } from '../lib/utils';
@@ -19,6 +19,7 @@ const GROUPS: Array<{ label: string; items: NavItem[] }> = [
     { label: 'Analytics', to: '/analytics', icon: BarChart3 },
     { label: 'Ask Mission AI', to: '/assistant', icon: Bot },
     { label: 'Intel Feed', to: '/intel', icon: Newspaper },
+    { label: 'Opportunity Agent', to: '/opportunities', icon: Rocket },
   ] },
   { label: 'Academics', items: [
     { label: 'Syllabus Tracker', to: '/academics', icon: BookOpen },

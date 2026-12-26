@@ -364,6 +364,7 @@ export function seedData(): Collections {
     content: seedContent(),
     resources: seedResources(),
     intel: [],
+    opportunities: [],
     chat: [],
   };
 }

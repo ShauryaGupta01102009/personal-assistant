@@ -162,6 +162,15 @@ export const SCHEMAS: Record<string, FieldDef[]> = {
     select('status', 'Status', ['New', 'Reviewing', 'Saved', 'Dismissed'], true), text('tags', 'Tags', true),
     select('verification', 'Verification', STATUS.verification, true), date('lastVerified', 'Last verified', true),
   ],
+  opportunities: [
+    text('title', 'Opportunity'), select('category', 'Category', ['Competition', 'Hackathon', 'Workshop', 'Internship', 'Research Programme', 'Scholarship', 'Olympiad', 'Programme / Bootcamp', 'Open Source', 'Portal', 'Other'], true),
+    text('source', 'Source', true), url('url', 'Article / source link'), url('officialUrl', 'Official registration link'), date('published', 'Published', true),
+    area('summary', 'Summary'), select('eligibility', 'Match', ['Strong match', 'Verify eligibility', 'Save for later'], true), numf('matchScore', 'Match score %', true),
+    area('matchReasons', 'Why it matches (one per line)'), area('blockers', 'Eligibility warnings (one per line)'), text('tags', 'Interest tags', true),
+    text('deadline', 'Deadline', true), date('verifiedDeadline', 'Verified deadline', true), select('verification', 'Verification', STATUS.verification, true),
+    date('lastVerified', 'Last verified', true), select('status', 'Status', ['New', 'Reviewing', 'Preparing', 'Applied', 'Saved', 'Dismissed'], true),
+    text('priority', 'Priority', true), area('aiNote', 'AI fit note'), area('notes', 'My notes'),
+  ],
   chat: [
     date('date', 'Date', true), select('role', 'Role', ['user', 'assistant'], true), text('provider', 'Provider', true), area('content', 'Message'),
   ],
@@ -193,6 +202,7 @@ export const META: Record<string, TableMeta> = {
   content: { title: 'Content & Personal Brand', description: 'Ideas, scripts, publishing schedule and performance.', statusField: 'status', dateField: 'publishDate' },
   resources: { title: 'Resource Library', description: 'Official sources, courses and tools with verification dates.', statusField: 'status', dateField: 'lastVerified' },
   intel: { title: 'Intel Feed', description: 'Automated study notes, lectures, resources and competition/exam alerts.', statusField: 'status', dateField: 'published' },
+  opportunities: { title: 'Opportunity Agent', description: 'Daily discovered programmes, competitions, workshops, internships and hackathons with eligibility matching and application prep.', statusField: 'status', dateField: 'published' },
   chat: { title: 'Assistant History', description: 'Ask Mission conversation records.', dateField: 'date' },
 };
 

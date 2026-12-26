@@ -23,7 +23,7 @@ jobs:
         with:
           node-version: 20
 
-      - name: Generate feed
+      - name: Generate Intel Feed
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ secrets.GEMINI_MODEL || 'gemini-2.5-flash' }}
@@ -31,14 +31,20 @@ jobs:
           YOUTUBE_CHANNELS: ${{ secrets.YOUTUBE_CHANNELS }}
         run: node scripts/generate-intel.mjs
 
-      - name: Commit updated feed
+      - name: Scan opportunities with Opportunity Agent
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ secrets.GEMINI_MODEL || 'gemini-2.5-flash' }}
+        run: node scripts/generate-opportunities.mjs
+
+      - name: Commit updated feeds
         run: |
           git config user.name "mission-2028-bot"
           git config user.email "mission-2028-bot@users.noreply.github.com"
-          git add public/intel/feed.json
+          git add public/intel/feed.json public/opportunities/feed.json
           if ! git diff --cached --quiet; then
-            git commit -m "Update MISSION 2028 intel feed"
+            git commit -m "Update MISSION 2028 intel and opportunity feeds"
             git push
           else
-            echo "Feed unchanged."
+            echo "Feeds unchanged."
           fi

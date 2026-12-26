@@ -76,6 +76,17 @@ Optional GitHub repository secrets make it more powerful:
 
 Every generated item is marked **Needs Verification** unless it is a direct official link. The app preserves your `Saved`, `Reviewing` and `Dismissed` choices when new feeds are imported. You can turn off auto-import in Settings, refresh manually, edit/delete items and convert any item into a suggested task.
 
+## 2.4 Opportunity Agent — find, match & prepare applications
+
+The **Opportunity Agent** workspace (`/opportunities`) imports `public/opportunities/feed.json`, regenerated daily by the same scheduled workflow (`scripts/generate-opportunities.mjs`). It looks for programmes, workshops, internships, competitions, hackathons, olympiads, scholarships and research programmes — both in your interest fields (robotics, AI, physics, clean energy, public policy, health tech, entrepreneurship, coding, Japanese) and beyond.
+
+- **Discovery:** 12 standing official portals plus 20 daily Google News RSS searches, filtered for last-365-day items and news noise. With `GEMINI_API_KEY` set, up to three items per day also get a short "why this may fit / what to verify" note.
+- **Matching:** a transparent keyword score against your Class 11 CBSE PCM profile, interests and tracked achievements/projects. Items are labelled **Strong match**, **Verify eligibility** or **Save for later**, with reasons and explicit warnings (e.g. "18+", "college students only", "B-school"). Class 11 internship eligibility is never assumed.
+- **Application kit:** one click opens a panel with an editable ready-to-paste application draft built from your real achievements/projects/skills, a document checklist (including parent/guardian consent for minors), an email-of-intent draft, a Google Form pre-fill link builder (when you supply the form's `entry.*` field IDs), notes, and a **Track as applied** button that creates a Master Task.
+- **Verification:** no deadline, fee or eligibility rule is invented. Everything is **Needs Verification** until you check the official site and use **Verify details** to record the real deadline, official URL and `lastVerified` date.
+
+**Safety boundary:** the agent never stores your passwords, solves CAPTCHAs, pays fees or clicks the final Submit on external sites. It prepares everything and hands off to the official form for your approval.
+
 ## 3. What is included
 
 | Area | Workspace | Contents |
@@ -96,6 +107,7 @@ Every generated item is marked **Needs Verification** unless it is a direct offi
 | Analytics | `/analytics` | Recharts dashboards computed from real records (syllabus, tasks, mocks, habits, applications, skills, projects) |
 | Ask Mission AI | `/assistant` | Context-aware chatbot with Gemini/OpenAI/Anthropic support, quick prompts and saved chat history |
 | Intel Feed | `/intel` | Daily automated notes, YouTube lectures, official resources and competition/exam/olympiad alerts with status workflow |
+| Opportunity Agent | `/opportunities` | Daily scanned programmes, workshops, internships, hackathons and competitions with eligibility scoring, verification, application kit and Google Form pre-fill |
 | Settings | `/settings` | Mission configuration, Supabase cloud sync, AI keys, feed URL, JSON backup, CSV export, restore, official source library, PWA notes |
 
 Every data table supports search, filters, sorting, add, edit, delete, detail view and CSV export. Records are stored in `localStorage` under `mission2028.data.v1`.
@@ -138,12 +150,14 @@ src/
   components/             SyncPanel and the shared UI kit
   pages/                  one workspace per area
 scripts/
-  generate-intel.mjs      scheduled feed generator
+  generate-intel.mjs           scheduled Intel Feed generator
+  generate-opportunities.mjs   daily Opportunity Agent scanner and matcher
 .github/workflows/
   deploy.yml              GitHub Pages deploy
-  intel.yml               daily feed generation
+  intel.yml               daily feed + opportunity generation
 public/
-  intel/feed.json         generated feed consumed by the app
+  intel/feed.json              generated Intel Feed consumed by the app
+  opportunities/feed.json      generated opportunity list consumed by the app
   manifest, service worker, PWA icons
 ```
 
@@ -155,7 +169,8 @@ public/
 - Always verify admissions, scholarship, exam and syllabus information from official sources before making decisions.
 - The AI assistant can make mistakes. It is a study aid, not an official source.
 - YouTube lectures are only included when a YouTube API key or channel IDs are configured. Without them the job still produces notes, prompts, resources and news.
-- GitHub Actions cron can be delayed by GitHub during busy periods. Treat the feed as alerts to verify, not as a real-time notification service.
+- GitHub Actions cron can be delayed by GitHub during busy periods. Treat the feeds as alerts to verify, not as a real-time notification service.
+- The Opportunity Agent cannot auto-register on external sites. It prepares your application kit and opens the official form; you review and submit. Registration requirements change frequently and are always marked Needs Verification.
 
 ## 8. GitHub Pages deployment
 
@@ -173,7 +188,7 @@ public/
 
 3. In the repository, open **Settings → Pages → Build and deployment** and choose **GitHub Actions**.
 4. The `.github/workflows/deploy.yml` workflow builds and publishes `dist/`. Your URL will be `https://YOUR_USERNAME.github.io/mission-2028/`.
-5. The `.github/workflows/intel.yml` workflow needs **Settings → Actions → General → Workflow permissions → Read and write repository permissions** so it can commit the regenerated feed. Add optional secrets under **Settings → Secrets and variables → Actions**.
+5. The `.github/workflows/intel.yml` workflow needs **Settings → Actions → General → Workflow permissions → Read and write repository permissions** so it can commit the regenerated feeds. Add optional secrets under **Settings → Secrets and variables → Actions**.
 6. To update the site later: `git add .`, `git commit -m "Update dashboard"`, `git push`.
 
 The Vite base path is `./`, routing is hash-based, and the manifest/service worker use relative paths, so the app works at a repository subpath. personal PDF/Word documents and `.env` files are excluded by `.gitignore`.

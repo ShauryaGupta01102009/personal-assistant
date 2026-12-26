@@ -30,11 +30,15 @@ const defaultSettings: AppSettings = {
   autoImportIntel: true,
   lastIntelImport: '',
   intelFeedUrl: '',
+  autoImportOpportunities: true,
+  lastOpportunityImport: '',
+  opportunityFeedUrl: '',
 };
 
 const LOCAL_ONLY_KEYS = [
   'supabaseUrl', 'supabaseAnonKey', 'syncEmail', 'syncToken', 'syncUserId', 'syncEnabled', 'autoSync', 'lastSyncAt', 'deviceId',
   'aiProvider', 'openaiKey', 'geminiKey', 'anthropicKey', 'aiModel', 'autoImportIntel', 'lastIntelImport', 'intelFeedUrl',
+  'autoImportOpportunities', 'lastOpportunityImport', 'opportunityFeedUrl',
 ];
 
 const touch = (s: Persisted): Persisted => ({ ...s, revision: new Date().toISOString() });

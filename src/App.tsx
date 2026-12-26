@@ -18,6 +18,7 @@ import { Planner } from './pages/Planner';
 import { SettingsPage } from './pages/Settings';
 import { Assistant } from './pages/Assistant';
 import { Intel } from './pages/Intel';
+import { Opportunities } from './pages/Opportunities';
 
 export default function App() {
   return (
@@ -40,6 +41,7 @@ export default function App() {
             <Route path="analytics" element={<Analytics />} />
             <Route path="assistant" element={<Assistant />} />
             <Route path="intel" element={<Intel />} />
+            <Route path="opportunities" element={<Opportunities />} />
             <Route path="planner" element={<Planner />} />
             <Route path="settings" element={<SettingsPage />} />
             <Route path="*" element={<Navigate to="/" replace />} />
