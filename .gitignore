@@ -1,0 +1,22 @@
+# Dependencies and build output
+node_modules/
+dist/
+.vite/
+*.tsbuildinfo
+
+# Local environment / credentials
+.env
+.env.*
+*.local
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Personal documents that should not be published
+*.pdf
+*.doc
+*.docx
+Free-Opportunities-India-International.doc*
