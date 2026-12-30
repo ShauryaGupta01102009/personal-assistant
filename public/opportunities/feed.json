@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-29T12:43:18.395Z",
+  "generatedAt": "2026-12-30T11:57:37.711Z",
   "generatedBy": "MISSION 2028 Opportunity Agent",
   "profileSummary": "Class 11 CBSE PCM + Computer Science, India, age band 16-17",
   "policy": "Every deadline and eligibility rule is Needs Verification until confirmed on the official source. Registration is never automated with your passwords.",
@@ -71,63 +71,62 @@
       "formHint": "Open the official registration page and check the exact fields before applying."
     },
     {
-      "id": "opp-4642c31d36aa40",
-      "title": "Public Health Hackathon: empowering high school students as tomorrow’s leaders and innovators in public health - Frontiers",
-      "category": "Hackathon",
-      "source": "Frontiers · via Google News",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdktoWjBtZC1TVl9VLVdBa3hDR0Jvb0RvZVRrS21Jcm9CNHAwLUR2QlM5TjkxZ2NoTGlvZWdYTGJ0SEN4YUVHSEZKb1VHUjR3UmNHMUNGTUtpM0lNRHhkR25ZNUREUEtlSXlCR1lRNFFiV0hnNmZJeWRJOEd5NEIzMU1NVXdtQng1V1RCbGJYZUhoVF8xaGc?oc=5",
-      "officialUrl": "https://www.frontiersin.org",
-      "published": "2026-01-28",
-      "summary": "Discovered by the daily Opportunity Agent search “Student hackathons”. Open the linked report and then confirm the exact registration link, eligibility, age/class rules and deadline on the organiser's official website. Nothing here is a confirmed date.",
-      "matchScore": 79,
+      "id": "opp-5f364b1fb4e006",
+      "title": "Biomedical research fellowship 2027: How Cleveland students can apply - Cleveland.com",
+      "category": "Research Programme",
+      "source": "Cleveland.com · via Google News",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcXF4QS00V2RUZXZ0ellLUm84c05sT3Zka0loanZ5NnNHR1RjYXlEVjNUdG92Mlg3MXNFNk01S2xRbWRQQk1DMzdxT1BzNEZndVlaWmpVZ01WN2I1eGRwVFJ5SUpmVF96WFd3SFlUTWdBQWJuM1RqNnZTX052SjNFTG93Y0RiSHpiaS00Z0lLU19Cak1XVjZPbXkxby03WlJEWlM0VXpLZjAxYzRibEhHVHpWbEF1emx2?oc=5",
+      "officialUrl": "https://www.cleveland.com",
+      "published": "2026-12-29",
+      "summary": "Discovered by the daily Opportunity Agent search “Summer research for teens”. Open the linked report and then confirm the exact registration link, eligibility, age/class rules and deadline on the organiser's official website. Nothing here is a confirmed date.",
+      "matchScore": 74,
       "eligibility": "Strong match",
       "matchReasons": [
-        "Matches your interests: ai, coding, innovation",
-        "Open to school students",
-        "High-school friendly",
+        "Matches your interests: ai, research, stem",
+        "Teen / youth programme",
         "Student opportunity"
       ],
       "blockers": [],
       "interestTags": [
         "ai",
-        "coding",
-        "innovation"
+        "research",
+        "stem"
       ],
       "action": "Open the official page, verify the current deadline and Class 11 eligibility, then click Prepare application.",
       "priority": "High",
       "status": "New",
-      "tags": "hackathon, coding, innovation",
+      "tags": "research, stem, summer",
       "deadline": "Needs Verification",
       "verification": "Needs Verification",
       "lastVerified": "",
       "formHint": "Open the official registration page and check the exact fields before applying."
     },
     {
-      "id": "opp-f2b80125444ca9",
-      "title": "Fully Online Google Summer of Code (GSoC) 2027: How Beginners Can Get Paid to Code Without a University Degree - Global South Opportunities",
-      "category": "Open Source",
-      "source": "Global South Opportunities · via Google News",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1TM2FuLXgwMERNNmF6ZnUtUlJlQkFRaVFCWmdNd181T0RQcTdzQXM2ZElXdjkyeXZfbHVDaUE5eTItV2cyajhOYTVkOU1SRjdrU1pZd1FIS1RsemJZWWhueU8zUHdKNFVwbHh3?oc=5",
-      "officialUrl": "https://www.globalsouthopportunities.com",
-      "published": "2026-12-06",
-      "summary": "Discovered by the daily Opportunity Agent search “Open-source student programmes”. Open the linked report and then confirm the exact registration link, eligibility, age/class rules and deadline on the organiser's official website. Nothing here is a confirmed date.",
+      "id": "opp-5978c98cf5447c",
+      "title": "Science competitions for your students to enter this year - The Royal Society of Chemistry",
+      "category": "Competition",
+      "source": "The Royal Society of Chemistry · via Google News",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcHJZTUhtLWkxLW5BRGtLcUlIQm5sVFlWOVFVYlViTHBTNkNlc3cxa2M1Y0FOWWlSbW9ZQmg0aGFQQjdkMks3WW9ycG9TWjVfMjh3aTFjZFoxMmp3eWxTT2I4YjdkUnk4WVdMYVhibU1RUEZpVHA1SXFpVk9NWXJWZE1EZUctSUktakkzNjh5WTN3bE9LVTRjNGdyQXJGc3BvcG8w?oc=5",
+      "officialUrl": "https://edu.rsc.org",
+      "published": "2026-03-09",
+      "summary": "Discovered by the daily Opportunity Agent search “Science fairs & exhibitions”. Open the linked report and then confirm the exact registration link, eligibility, age/class rules and deadline on the organiser's official website. Nothing here is a confirmed date.",
       "matchScore": 74,
       "eligibility": "Verify eligibility",
       "matchReasons": [
-        "Matches your interests: ai, coding, open source",
-        "Student opportunity",
-        "Online participation possible"
+        "Matches your interests: ai, science, innovation",
+        "Connects to your tracked profile: isef",
+        "Student opportunity"
       ],
       "blockers": [],
       "interestTags": [
         "ai",
-        "coding",
-        "open source"
+        "science",
+        "innovation"
       ],
       "action": "Check the official rules for age, class and dates before preparing an application.",
       "priority": "High",
       "status": "New",
-      "tags": "open source, coding, software",
+      "tags": "science, innovation, isef, project",
       "deadline": "Needs Verification",
       "verification": "Needs Verification",
       "lastVerified": "",
@@ -379,6 +378,37 @@
       "formHint": "Open the official registration page and check the exact fields before applying."
     },
     {
+      "id": "opp-43e8cb8284caf2",
+      "title": "Four government PU students selected for ‘Sakura Science Program 2026’ in Japan - The Hindu",
+      "category": "Programme / Bootcamp",
+      "source": "The Hindu · via Google News",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOVnc4X1dCWWV2d1A1YVNOcTJyNHM0aFdCdHpuUTRDbU9uXzUyRXBLZ2liUjI3N3FRSFBZMjdpOWdjWTVIaVNvanlyMkx3aTlmaEJFVTltY01LbVhsanRNOGtsOUtOMGM1aHBTb0lwbUprd0pxVDZ5dG5RaUxxcjVRYjFrMFBTUlpaazZFQVB1UGp6czcwWVZVTUVzOEtuSWc0ZzJlTnlOTEZ5QWFaRVROcFlsSTVaN1FqemtNUUQ3cnIzQ3RZTlNKa1VtQ2VVVXRrYjBoeWx3SFE0YTJXdzVJ0gHmAUFVX3lxTE11TF95d2VsTkpENWdIOHlTbC1SbHdkNTd3bU5BYmJfN2F6SF9ENEg4dW5LS1lQemQ2UEFBRzFoSkxmN0NaWHYxZzgzMU5iTkNLZG83Tkt5U0IxNTM4RXZkdE1ESXJDSGtrRjYwZnlJdEhiOVNSa1o0N3FUVERJTXRDdVNpTUNfbDI4YWczZExVYTN6ZHIxZVZBa3F5a0hXWHpnWGk3RHZmbU5NbVp4SjB4dElkUDYwbUNybWFpUXVnb3g4ZWVWeTkySmRqQ0Ridnpza252MGJaNkVXRmJBSFdvN0Y3R0N3?oc=5",
+      "officialUrl": "https://www.thehindu.com",
+      "published": "2026-05-26",
+      "summary": "Discovered by the daily Opportunity Agent search “Japanese & language programmes”. Open the linked report and then confirm the exact registration link, eligibility, age/class rules and deadline on the organiser's official website. Nothing here is a confirmed date.",
+      "matchScore": 69,
+      "eligibility": "Verify eligibility",
+      "matchReasons": [
+        "Matches your interests: ai, science, japanese, language",
+        "Student opportunity"
+      ],
+      "blockers": [],
+      "interestTags": [
+        "ai",
+        "science",
+        "japanese",
+        "language"
+      ],
+      "action": "Check the official rules for age, class and dates before preparing an application.",
+      "priority": "Medium",
+      "status": "New",
+      "tags": "japanese, language, scholarship, exchange",
+      "deadline": "Needs Verification",
+      "verification": "Needs Verification",
+      "lastVerified": "",
+      "formHint": "Open the official registration page and check the exact fields before applying."
+    },
+    {
       "id": "opp-6bc6d9d0e8bf98",
       "title": "Punjab govt organises AI hackathon, over 1,000 students trained - ET Education",
       "category": "Hackathon",
@@ -415,7 +445,7 @@
       "source": "Verified official portal",
       "url": "https://olympiads.hbcse.tifr.res.in/",
       "officialUrl": "https://olympiads.hbcse.tifr.res.in/",
-      "published": "2026-12-29",
+      "published": "2026-12-30",
       "summary": "Official hub for Indian National Olympiads and international selection camps. Check current notifications, eligibility and exam dates directly here. This is a standing official source, not a confirmed open registration. Verify current openings before acting.",
       "matchScore": 68,
       "eligibility": "Verify eligibility",
@@ -447,7 +477,7 @@
       "source": "Verified official portal",
       "url": "https://www.wro-association.org/",
       "officialUrl": "https://www.wro-association.org/",
-      "published": "2026-12-29",
+      "published": "2026-12-30",
       "summary": "Official World Robot Olympiad site for season rules, regional events and registration announcements. Verify your country/region page for current dates. This is a standing official source, not a confirmed open registration. Verify current openings before acting.",
       "matchScore": 68,
       "eligibility": "Verify eligibility",
@@ -478,7 +508,7 @@
       "source": "Verified official portal",
       "url": "https://www.societyforscience.org/isef/",
       "officialUrl": "https://www.societyforscience.org/isef/",
-      "published": "2026-12-29",
+      "published": "2026-12-30",
       "summary": "Official information on the International Science and Engineering Fair and affiliated fairs. Check school-fair qualification and eligibility rules. This is a standing official source, not a confirmed open registration. Verify current openings before acting.",
       "matchScore": 68,
       "eligibility": "Verify eligibility",
@@ -511,7 +541,7 @@
       "source": "Verified official portal",
       "url": "https://aim.gov.in/",
       "officialUrl": "https://aim.gov.in/",
-      "published": "2026-12-29",
+      "published": "2026-12-30",
       "summary": "Government of India innovation ecosystem including Atal Tinkering Labs and student challenges. Check which programmes are open right now. This is a standing official source, not a confirmed open registration. Verify current openings before acting.",
       "matchScore": 68,
       "eligibility": "Verify eligibility",
@@ -544,7 +574,7 @@
       "source": "Verified official portal",
       "url": "https://www.nasa.gov/learning-resources/",
       "officialUrl": "https://www.nasa.gov/learning-resources/",
-      "published": "2026-12-29",
+      "published": "2026-12-30",
       "summary": "Official NASA student learning and challenge hub. Check age band and registration windows for each activity. This is a standing official source, not a confirmed open registration. Verify current openings before acting.",
       "matchScore": 68,
       "eligibility": "Verify eligibility",
@@ -578,7 +608,7 @@
       "source": "Verified official portal",
       "url": "https://www.mit.edu/admissions-aid/",
       "officialUrl": "https://www.mit.edu/admissions-aid/",
-      "published": "2026-12-29",
+      "published": "2026-12-30",
       "summary": "Official MIT admissions and pre-college information. Verify age, grade and application rules directly. This is a standing official source, not a confirmed open registration. Verify current openings before acting.",
       "matchScore": 64,
       "eligibility": "Verify eligibility",
@@ -631,6 +661,37 @@
       "formHint": "Open the official registration page and check the exact fields before applying."
     },
     {
+      "id": "opp-4859134ae80d97",
+      "title": "Sanskriti K.M.V. School hosts Three-Day Stem, AI and Robotics Workshop - Cityairnews",
+      "category": "Workshop",
+      "source": "Cityairnews · via Google News",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNa2VvMHdkWVBoZ1pEQ3Q5elVqZEQwU211SEo4X1ZLZjdEdDRPYUs1ckpRZjY2czFFUFB0Qi1aVFhkREZXT0ZZU21KdFlPdkJtUHNWM3pvWFFuWWN2czVMN2dIam10b0hfMUY4R3g4OHREaEtwNGsweUw3RmtUS2Q1THltY0tsTGlhaXFkelMwLVJVbUo5WWk0MUduSXJfTVYzNUl4dQ?oc=5",
+      "officialUrl": "https://www.cityairnews.com",
+      "published": "2026-12-09",
+      "summary": "Discovered by the daily Opportunity Agent search “Robotics & engineering workshops”. Open the linked report and then confirm the exact registration link, eligibility, age/class rules and deadline on the organiser's official website. Nothing here is a confirmed date.",
+      "matchScore": 64,
+      "eligibility": "Verify eligibility",
+      "matchReasons": [
+        "Matches your interests: robotics, ai, engineering, electronics"
+      ],
+      "blockers": [],
+      "interestTags": [
+        "robotics",
+        "ai",
+        "engineering",
+        "electronics",
+        "stem"
+      ],
+      "action": "Check the official rules for age, class and dates before preparing an application.",
+      "priority": "Medium",
+      "status": "New",
+      "tags": "robotics, electronics, engineering, workshop",
+      "deadline": "Needs Verification",
+      "verification": "Needs Verification",
+      "lastVerified": "",
+      "formHint": "Open the official registration page and check the exact fields before applying."
+    },
+    {
       "id": "opp-afb5ad67d5a318",
       "title": "Harvard Crimson Global Essay Competition 2027: Registrations open for students aged 10-18, details here - India Today",
       "category": "Competition",
@@ -655,35 +716,6 @@
       "priority": "Medium",
       "status": "New",
       "tags": "public policy, writing, essay, debate",
-      "deadline": "Needs Verification",
-      "verification": "Needs Verification",
-      "lastVerified": "",
-      "formHint": "Open the official registration page and check the exact fields before applying."
-    },
-    {
-      "id": "opp-147a131edf370e",
-      "title": "Scholarship Roundup: November 25-2026 - MorungExpress",
-      "category": "Scholarship",
-      "source": "MorungExpress · via Google News",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1OS1I4NXd5dEtPa3BKWURadkFrUTNoSXNrTVVfOXJPNG9qbW11TDJvMEhWX2ZTRTlhMm1qSmc5eHY3bXBEQ3FPdVRtMlNvNmFOd0ZRU0VmZF9oczdLQUlwdmtsYk9sZ0hwX0xkOF9lc0tLUl9H?oc=5",
-      "officialUrl": "https://www.morungexpress.com",
-      "published": "2026-11-24",
-      "summary": "Discovered by the daily Opportunity Agent search “STEM scholarships”. Open the linked report and then confirm the exact registration link, eligibility, age/class rules and deadline on the organiser's official website. Nothing here is a confirmed date.",
-      "matchScore": 64,
-      "eligibility": "Verify eligibility",
-      "matchReasons": [
-        "Matches your interests: ai, science, stem"
-      ],
-      "blockers": [],
-      "interestTags": [
-        "ai",
-        "science",
-        "stem"
-      ],
-      "action": "Check the official rules for age, class and dates before preparing an application.",
-      "priority": "Medium",
-      "status": "New",
-      "tags": "scholarship, stem, science",
       "deadline": "Needs Verification",
       "verification": "Needs Verification",
       "lastVerified": "",
@@ -812,44 +844,13 @@
       "formHint": "Open the official registration page and check the exact fields before applying."
     },
     {
-      "id": "opp-4859134ae80d97",
-      "title": "Sanskriti K.M.V. School hosts Three-Day Stem, AI and Robotics Workshop - Cityairnews",
-      "category": "Workshop",
-      "source": "Cityairnews · via Google News",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNa2VvMHdkWVBoZ1pEQ3Q5elVqZEQwU211SEo4X1ZLZjdEdDRPYUs1ckpRZjY2czFFUFB0Qi1aVFhkREZXT0ZZU21KdFlPdkJtUHNWM3pvWFFuWWN2czVMN2dIam10b0hfMUY4R3g4OHREaEtwNGsweUw3RmtUS2Q1THltY0tsTGlhaXFkelMwLVJVbUo5WWk0MUduSXJfTVYzNUl4dQ?oc=5",
-      "officialUrl": "https://www.cityairnews.com",
-      "published": "2026-07-08",
-      "summary": "Discovered by the daily Opportunity Agent search “Robotics & engineering workshops”. Open the linked report and then confirm the exact registration link, eligibility, age/class rules and deadline on the organiser's official website. Nothing here is a confirmed date.",
-      "matchScore": 64,
-      "eligibility": "Verify eligibility",
-      "matchReasons": [
-        "Matches your interests: robotics, ai, engineering, electronics"
-      ],
-      "blockers": [],
-      "interestTags": [
-        "robotics",
-        "ai",
-        "engineering",
-        "electronics",
-        "stem"
-      ],
-      "action": "Check the official rules for age, class and dates before preparing an application.",
-      "priority": "Medium",
-      "status": "New",
-      "tags": "robotics, electronics, engineering, workshop",
-      "deadline": "Needs Verification",
-      "verification": "Needs Verification",
-      "lastVerified": "",
-      "formHint": "Open the official registration page and check the exact fields before applying."
-    },
-    {
-      "id": "opp-9be1e4f777a2d0",
-      "title": "NLU Jodhpur Invites Submissions for Pranita Mehta Memorial Essay Writing Competition 2027 - SCC Online",
+      "id": "opp-b8526b71b5a4f8",
+      "title": "Republic Day 2027 Online Competitions: Essay, Painting, Quiz by 31 Dec - Education21",
       "category": "Competition",
-      "source": "SCC Online · via Google News",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTjh3NGNlYUpSZzllS3I5VXRsVkt6TGtGOHpZNUoyUWdiMzhhTWpQVUhvWHZnS2xxRkR2YWZ0MGFaQUNWd0RLSS1FbEZ4OFZwLWZ5Y1djaVdqOG1objd2VTJ3YXhScS1YaHo4VWdIZDRsclQweUI0VnNIN1QweDZubEN0RlRQcWdhdkZzcXh2VWtWdFUwN3dub1h5c1Z6QWZ3QldBclMzNlFkbGdY?oc=5",
-      "officialUrl": "https://www.scconline.com",
-      "published": "2026-12-18",
+      "source": "Education21 · via Google News",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9keGxxVGpQdUZFQ0s3ZmdGU0RiVHFxZkdKdzdhV0hxcFhyTG1FUnotSjFCM0FTQTVCTmVaMGNEd0tuQkNFbXRhYmlLdDQ2bXItX2F6cVd3YlhnNnk1NWRIWXlfLVcyZmM?oc=5",
+      "officialUrl": "https://education21.in",
+      "published": "2026-12-27",
       "summary": "Discovered by the daily Opportunity Agent search “Public policy & essay contests”. Open the linked report and then confirm the exact registration link, eligibility, age/class rules and deadline on the organiser's official website. Nothing here is a confirmed date.",
       "matchScore": 59,
       "eligibility": "Verify eligibility",
@@ -1000,6 +1001,39 @@
       "formHint": "Open the official registration page and check the exact fields before applying."
     },
     {
+      "id": "opp-dde7a5cbb7ecb7",
+      "title": "Never Written a Line of Code? Alexandria Teens Want to Help You Get Started - The Zebra",
+      "category": "Hackathon",
+      "source": "The Zebra · via Google News",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUl9jamJ1TkxoUWdQaXRJbkZCWXJnS2FrLU5HbDE4dXFrc0pSano3OHM3Sms0dUE1WWJRQVNvTHlBeFNqcEFCVnl5QmdSUUFjVS10N19KNHhod01mME1BWTdPdENQa19QemhpeTFqN2RLT2lyTjdDcWlhY2x0dk9LUExxT2JXbEh5bU9vNWM3WTQxN0hXNDRR?oc=5",
+      "officialUrl": "https://thezebra.org",
+      "published": "2026-12-29",
+      "summary": "Discovered by the daily Opportunity Agent search “Student hackathons”. Open the linked report and then confirm the exact registration link, eligibility, age/class rules and deadline on the organiser's official website. Nothing here is a confirmed date.",
+      "matchScore": 48,
+      "eligibility": "Verify eligibility",
+      "matchReasons": [
+        "Matches your interests: ai, coding, innovation",
+        "Teen / youth programme",
+        "Student opportunity"
+      ],
+      "blockers": [
+        "Looks like a news report rather than an open registration"
+      ],
+      "interestTags": [
+        "ai",
+        "coding",
+        "innovation"
+      ],
+      "action": "Check the official rules for age, class and dates before preparing an application.",
+      "priority": "Low",
+      "status": "New",
+      "tags": "hackathon, coding, innovation",
+      "deadline": "Needs Verification",
+      "verification": "Needs Verification",
+      "lastVerified": "",
+      "formHint": "Open the official registration page and check the exact fields before applying."
+    },
+    {
       "id": "opp-ca48ba4c76474c",
       "title": "State-level science exhibition to be held in Chitradurga today - The Times of India",
       "category": "Competition",
@@ -1027,6 +1061,39 @@
       "priority": "Low",
       "status": "New",
       "tags": "science, innovation, isef, project",
+      "deadline": "Needs Verification",
+      "verification": "Needs Verification",
+      "lastVerified": "",
+      "formHint": "Open the official registration page and check the exact fields before applying."
+    },
+    {
+      "id": "opp-bcfc57f172ea09",
+      "title": "68 per cent Indian professionals plan 2027 job switch: foundit survey - TechGig",
+      "category": "Open Source",
+      "source": "TechGig · via Google News",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWG5XWmpjem9HMUlaTnYxMndva2xvVWlWbWM1b2QtcE9YX3U2QWFuZWtCLTd0dUcta2hyLVJBcWhFOVRubWYwVXZfeEhFcDlyMDZBa0NvQl9WS09FckVwT3haTzJteWNQOV9ueXIxVjJuc2hxZ2lvNGozTUV6WWNha29aQW4zcXVDeFVxMVVpZ194T1Y5aHhKR2RqdFdOMG1TaUhZd1lnTHMyWDBvdnlqV0xSNXBVRknSAbwBQVVfeXFMTzRvWTNoWEdwb1dILVMtNmtLalFyWmFtRGZjZEVtUU5fZjNJNkpKeWJMckdibmN6RHg1c3h3LUFBNTRoN0F6ZlZhXzNDVlprUkJSYmMzLVhtM1BFTHItNGIyOXlmMW5iOGNNU1dhMGllc0xsUVdoOGNlOEJpaXNEQnlYOW0xc2xfSE5aTkdXN3JhLUNOZnpwNng5cHFWdnAwYmF1LXE1WVZPc19PWGRZUDB3QUtQem1qQUV1Rk0?oc=5",
+      "officialUrl": "https://techgig.com",
+      "published": "2026-11-05",
+      "summary": "Discovered by the daily Opportunity Agent search “Open-source student programmes”. Open the linked report and then confirm the exact registration link, eligibility, age/class rules and deadline on the organiser's official website. Nothing here is a confirmed date.",
+      "matchScore": 48,
+      "eligibility": "Verify eligibility",
+      "matchReasons": [
+        "Matches your interests: ai, coding, open source",
+        "Student opportunity",
+        "India-relevant"
+      ],
+      "blockers": [
+        "Looks like a news report rather than an open registration"
+      ],
+      "interestTags": [
+        "ai",
+        "coding",
+        "open source"
+      ],
+      "action": "Check the official rules for age, class and dates before preparing an application.",
+      "priority": "Low",
+      "status": "New",
+      "tags": "open source, coding, software",
       "deadline": "Needs Verification",
       "verification": "Needs Verification",
       "lastVerified": "",
@@ -1166,47 +1233,13 @@
       "formHint": "Open the official registration page and check the exact fields before applying."
     },
     {
-      "id": "opp-1cde2d821c4006",
-      "title": "World Robot Olympiad 2026: India Wins Gold in Future Engineers Category - StudyIQ",
-      "category": "Competition",
-      "source": "StudyIQ · via Google News",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9tVEg4c3lrc1o1ZU1qdlZJN0haVk9fdEl2U1VhZ2h3NUZZUl9UbFBFUWR3TElPNUpGTnViY3VFOE5OZEJfd2JBT0lyU0JNaENORTZURnFYTUpnNENfRmNwdGFQajBNQ05Qb24w?oc=5",
-      "officialUrl": "https://www.studyiq.com",
-      "published": "2026-12-17",
-      "summary": "Discovered by the daily Opportunity Agent search “Robotics competitions”. Open the linked report and then confirm the exact registration link, eligibility, age/class rules and deadline on the organiser's official website. Nothing here is a confirmed date.",
-      "matchScore": 44,
-      "eligibility": "Verify eligibility",
-      "matchReasons": [
-        "Matches your interests: robotics, wro, ai, engineering",
-        "Connects to your tracked profile: wro",
-        "India-relevant"
-      ],
-      "blockers": [
-        "Reports a past result — check the organiser site for the next cycle"
-      ],
-      "interestTags": [
-        "robotics",
-        "wro",
-        "ai",
-        "engineering"
-      ],
-      "action": "Check the official rules for age, class and dates before preparing an application.",
-      "priority": "Low",
-      "status": "New",
-      "tags": "robotics, wro, engineering",
-      "deadline": "Needs Verification",
-      "verification": "Needs Verification",
-      "lastVerified": "",
-      "formHint": "Open the official registration page and check the exact fields before applying."
-    },
-    {
       "id": "opp-f65e956cabc0ec",
       "title": "SUTD Admissions — official site",
       "category": "Portal",
       "source": "Verified official portal",
       "url": "https://www.sutd.edu.sg/",
       "officialUrl": "https://www.sutd.edu.sg/",
-      "published": "2026-12-29",
+      "published": "2026-12-30",
       "summary": "Official Singapore University of Technology and Design site. Check student outreach and application rules. This is a standing official source, not a confirmed open registration. Verify current openings before acting.",
       "matchScore": 43,
       "eligibility": "Verify eligibility",
@@ -1227,38 +1260,6 @@
       "priority": "Low",
       "status": "New",
       "tags": "singapore, engineering, design, innovation",
-      "deadline": "Needs Verification",
-      "verification": "Needs Verification",
-      "lastVerified": "",
-      "formHint": "Open the official registration page and check the exact fields before applying."
-    },
-    {
-      "id": "opp-52e46b1c65c585",
-      "title": "PNRI showcases peaceful uses of nuclear science during 54th Atomic Energy Week - The Manila Times",
-      "category": "Competition",
-      "source": "The Manila Times · via Google News",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNOU9vekZUWmp1NlZOeFRoR2tTak5ZLVlXc1dEZVJtaW4xN1ZBZGxtZEViVEtfZm4wUldfV3dod2NzTndYR1B5T3U4ZzlOeUpVTjZTamZuTXpyakZsd3c5dEhVM2xCYmdkU2xkQXBaRWhibG0xUER6cnBaVng0aXM2eFl4NmlLWU5VS1ZMMGtTaTNfU2RVWXIxZUZJNmhsOWxDY3loUXRSRUJiMjJyWGhwWDBFb1NHZ2dMS3VfTVUwSF9iQ2hTekFFTUJ2X1UwSW1SX1lsR05yTkQxQVNSTzB5SDJjMjJKMF9m0gHuAUFVX3lxTE1qN3Z5Q182LU93Zl9wYlNVR2V1akoteHlNbXFGVHMyYWZSeF83OWZ1dENIOHp6QXRVNjBQQXNCbnRubHhhWDA0MWpJaUhHV2xmZHZyRWlSbHFLQk1DeGxOazY2UkxIeERXUGJHbUh2MjdsSTFTQUNrOWtOZTNUY3hDdDQ1RTAwQkxId3dNam1rLUZIRzJXOFJNS2NyZ2xGWkEzeFRSRHA0dHp3YnFIa0ZiLVVjLW1jS21maXBFaGhsdE1yc0pySlc4MTJLOElSYTBHVmV2S3M2b0tpVWNhYTI5dldNelZnWmY2SDlwMkE?oc=5",
-      "officialUrl": "https://www.manilatimes.net",
-      "published": "2026-12-18",
-      "summary": "Discovered by the daily Opportunity Agent search “International teen competitions”. Open the linked report and then confirm the exact registration link, eligibility, age/class rules and deadline on the organiser's official website. Nothing here is a confirmed date.",
-      "matchScore": 43,
-      "eligibility": "Verify eligibility",
-      "matchReasons": [
-        "Matches your interests: ai, science, stem",
-        "Teen / youth programme"
-      ],
-      "blockers": [
-        "Looks like a news report rather than an open registration"
-      ],
-      "interestTags": [
-        "ai",
-        "science",
-        "stem"
-      ],
-      "action": "Check the official rules for age, class and dates before preparing an application.",
-      "priority": "Low",
-      "status": "New",
-      "tags": "international, stem, competition",
       "deadline": "Needs Verification",
       "verification": "Needs Verification",
       "lastVerified": "",
@@ -1394,71 +1395,6 @@
       "formHint": "Open the official registration page and check the exact fields before applying."
     },
     {
-      "id": "opp-9694cb562a9a27",
-      "title": "Inspiring the Next Generation of Child Health Researchers - CU Anschutz newsroom",
-      "category": "Research Programme",
-      "source": "CU Anschutz newsroom · via Google News",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVDFTWGtaRF9ndXFDMWlaNGVCSGlNQUFYQ183dTZjb0ZyZ3NOcWxBYzlMZG94ZG1HZFhUT2FTSVRYb04xT2c3eGdUV3pHak5YNXU2bi1YSU9zZWFXUmJWb1RnUnNocWdERWhYbWZybk9FZTVBdGN4TFdMRE1yUlM0X1JySXZhZWd2MG5TT1FnelRNYy1YRUxSMkRzbVHSAawBQVVfeXFMT0ZtZmZ5X2ZlRkxQY2pEcmJkY1dGeFFINmxVVFVqVzR6dVBGcFdES2FqQkRkWVRGM0NKQTlTOThDbHoxVUJQSGNKcE5hWWNjT2pxRE9WTG1GcXVOcWQwWjEyT2ZkSmE4ejAxLTNRUEdta0t1eUUzQWFEYjdJVjRVOFNLX3VZTklGWFFEcjVNamMySjg2VXV1RlgwaG1rWEhHM3FyamdKazllTDZTMA?oc=5",
-      "officialUrl": "https://news.cuanschutz.edu",
-      "published": "2026-06-23",
-      "summary": "Discovered by the daily Opportunity Agent search “Summer research for teens”. Open the linked report and then confirm the exact registration link, eligibility, age/class rules and deadline on the organiser's official website. Nothing here is a confirmed date.",
-      "matchScore": 43,
-      "eligibility": "Verify eligibility",
-      "matchReasons": [
-        "Matches your interests: ai, research, stem",
-        "Teen / youth programme"
-      ],
-      "blockers": [
-        "Looks like a news report rather than an open registration"
-      ],
-      "interestTags": [
-        "ai",
-        "research",
-        "stem"
-      ],
-      "action": "Check the official rules for age, class and dates before preparing an application.",
-      "priority": "Low",
-      "status": "New",
-      "tags": "research, stem, summer",
-      "deadline": "Needs Verification",
-      "verification": "Needs Verification",
-      "lastVerified": "",
-      "formHint": "Open the official registration page and check the exact fields before applying."
-    },
-    {
-      "id": "opp-34ef27a7a48e0a",
-      "title": "Young Scholars Invent introduces Houston students to digital health innovation at Rice - Rice University",
-      "category": "Hackathon",
-      "source": "Rice University · via Google News",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcVgxZXlidDFCTERCOGVhTHJzQXI3WlU3TjUxYkhzdXR2dHR3SmVHaXdCbzRxUWJfSmh2TnhocXNwUDhQdTZfYzVVV01nUkdJYWlzaU5FSjAxbnZ2T2tZeGhwRDU3UzNocDllN0tZa1dqajJVVk5pa0YtWnlCbmFYQUZoSnBhREh1VUVIOGpRelJuZ0lWYUtjNV9jdXJldVFBeFU3dV9IUWVpbkI1U2hVVnFR?oc=5",
-      "officialUrl": "https://news.rice.edu",
-      "published": "2026-06-10",
-      "summary": "Discovered by the daily Opportunity Agent search “Health & femtech innovation”. Open the linked report and then confirm the exact registration link, eligibility, age/class rules and deadline on the organiser's official website. Nothing here is a confirmed date.",
-      "matchScore": 43,
-      "eligibility": "Verify eligibility",
-      "matchReasons": [
-        "Matches your interests: ai, health tech, femtech, innovation",
-        "Student opportunity"
-      ],
-      "blockers": [
-        "Looks like a news report rather than an open registration"
-      ],
-      "interestTags": [
-        "ai",
-        "health tech",
-        "femtech",
-        "innovation"
-      ],
-      "action": "Check the official rules for age, class and dates before preparing an application.",
-      "priority": "Low",
-      "status": "New",
-      "tags": "health tech, femtech, healthcare, innovation",
-      "deadline": "Needs Verification",
-      "verification": "Needs Verification",
-      "lastVerified": "",
-      "formHint": "Open the official registration page and check the exact fields before applying."
-    },
-    {
       "id": "opp-e1402763504ac9",
       "title": "US high school students develop biological technology to protect honeybees from deadly mites and viruses, - The Times of India",
       "category": "Competition",
@@ -1495,13 +1431,47 @@
       "formHint": "Open the official registration page and check the exact fields before applying."
     },
     {
+      "id": "opp-f0d81090d01f76",
+      "title": "Korean Team Wins All-Gold at 19th International Astronomy and Astrophysics Olympiad in Hanoi - DongA Science",
+      "category": "Competition",
+      "source": "DongA Science · via Google News",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1UeTNxMXltWUJJeFN4VjdOdXdDa3Bsb216UTc2YWZHdzlYaWNwQy1oQzJFd29Lc2hDajY5Mzkyb3VrTzhtZnpiNWJaNFFwTV9leEtaZA?oc=5",
+      "officialUrl": "https://www.dongascience.com",
+      "published": "2026-10-06",
+      "summary": "Discovered by the daily Opportunity Agent search “International teen competitions”. Open the linked report and then confirm the exact registration link, eligibility, age/class rules and deadline on the organiser's official website. Nothing here is a confirmed date.",
+      "matchScore": 39,
+      "eligibility": "Save for later",
+      "matchReasons": [
+        "Matches your interests: ai, physics, astronomy, science",
+        "Teen / youth programme"
+      ],
+      "blockers": [
+        "Reports a past result — check the organiser site for the next cycle"
+      ],
+      "interestTags": [
+        "ai",
+        "physics",
+        "astronomy",
+        "science",
+        "stem"
+      ],
+      "action": "Keep for later or dismiss. No deadline is assumed until verified on the official source.",
+      "priority": "Low",
+      "status": "New",
+      "tags": "international, stem, competition",
+      "deadline": "Needs Verification",
+      "verification": "Needs Verification",
+      "lastVerified": "",
+      "formHint": "Open the official registration page and check the exact fields before applying."
+    },
+    {
       "id": "opp-9b32904b19bde6",
       "title": "CBSE Academic — official syllabus & innovation updates",
       "category": "Portal",
       "source": "Verified official portal",
       "url": "https://cbseacademic.nic.in/",
       "officialUrl": "https://cbseacademic.nic.in/",
-      "published": "2026-12-29",
+      "published": "2026-12-30",
       "summary": "Official CBSE source for curriculum, assessment and school-level initiatives. Use this to verify exam and programme announcements. This is a standing official source, not a confirmed open registration. Verify current openings before acting.",
       "matchScore": 38,
       "eligibility": "Save for later",
@@ -1534,7 +1504,7 @@
       "source": "Verified official portal",
       "url": "https://education.github.com/pack",
       "officialUrl": "https://education.github.com/pack",
-      "published": "2026-12-29",
+      "published": "2026-12-30",
       "summary": "Free developer tools and learning resources for students. Check the exact eligibility criteria before applying. This is a standing official source, not a confirmed open registration. Verify current openings before acting.",
       "matchScore": 38,
       "eligibility": "Save for later",
@@ -1721,6 +1691,38 @@
       "formHint": "Open the official registration page and check the exact fields before applying."
     },
     {
+      "id": "opp-6edf9ec5563ed0",
+      "title": "Rutgers, RWJBarnabas Collaborate on Health Innovation Hub - HCI Innovation Group",
+      "category": "Hackathon",
+      "source": "HCI Innovation Group · via Google News",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQYkVsX2JCMFhJVjdnRHljZTNoa0RSTWxRT3lEbUh0Z29hWW1peERJMzlHS2pzSnJDUm1JeVlkUDVIWFFBaVc2Ml95Znd4dnh3a0ZOQ1FSc1VMRkdpWjVaa1pxdTI2LUV6T3dvNjJmeG9iVzVaVGZzU01sLU1hNFhxc1BZQjk3dVRjaG9hc0JnZnMtOGRtWDA3QlFwaTh0dW03QlJERzlzbzZab3BEX2N0dTBHS1lyTDBXZVVKYXRwVnF2VS1ncUpITDdVSlluSDJ5bUtvWHVoSHJzZw?oc=5",
+      "officialUrl": "https://www.hcinnovationgroup.com",
+      "published": "2026-09-15",
+      "summary": "Discovered by the daily Opportunity Agent search “Health & femtech innovation”. Open the linked report and then confirm the exact registration link, eligibility, age/class rules and deadline on the organiser's official website. Nothing here is a confirmed date.",
+      "matchScore": 38,
+      "eligibility": "Save for later",
+      "matchReasons": [
+        "Matches your interests: ai, health tech, femtech, innovation"
+      ],
+      "blockers": [
+        "Looks like a news report rather than an open registration"
+      ],
+      "interestTags": [
+        "ai",
+        "health tech",
+        "femtech",
+        "innovation"
+      ],
+      "action": "Keep for later or dismiss. No deadline is assumed until verified on the official source.",
+      "priority": "Low",
+      "status": "New",
+      "tags": "health tech, femtech, healthcare, innovation",
+      "deadline": "Needs Verification",
+      "verification": "Needs Verification",
+      "lastVerified": "",
+      "formHint": "Open the official registration page and check the exact fields before applying."
+    },
+    {
       "id": "opp-5f2578b34776d4",
       "title": "Indian-origin teen who died by suicide had inappropriate relationship with NYC teacher: Report - Moneycontrol.com",
       "category": "Internship",
@@ -1761,7 +1763,7 @@
       "source": "Verified official portal",
       "url": "https://www.ntu.edu.sg/",
       "officialUrl": "https://www.ntu.edu.sg/",
-      "published": "2026-12-29",
+      "published": "2026-12-30",
       "summary": "Official Nanyang Technological University information. Verify any student programme or scholarship directly. This is a standing official source, not a confirmed open registration. Verify current openings before acting.",
       "matchScore": 33,
       "eligibility": "Save for later",
@@ -1825,7 +1827,7 @@
       "source": "Verified official portal",
       "url": "https://www.mext.go.jp/en/program/scholarship/index.htm",
       "officialUrl": "https://www.mext.go.jp/en/program/scholarship/index.htm",
-      "published": "2026-12-29",
+      "published": "2026-12-30",
       "summary": "Official MEXT scholarship information. Check the current cycle, age/grade rules and embassy deadlines before planning. This is a standing official source, not a confirmed open registration. Verify current openings before acting.",
       "matchScore": 32,
       "eligibility": "Save for later",
@@ -1890,7 +1892,7 @@
       "source": "Verified official portal",
       "url": "https://www.nus.edu.sg/",
       "officialUrl": "https://www.nus.edu.sg/",
-      "published": "2026-12-29",
+      "published": "2026-12-30",
       "summary": "Official National University of Singapore information. Check outreach programmes and admission requirements here. This is a standing official source, not a confirmed open registration. Verify current openings before acting.",
       "matchScore": 28,
       "eligibility": "Save for later",
@@ -1915,19 +1917,20 @@
       "formHint": "Open the official registration page and check the exact fields before applying."
     },
     {
-      "id": "opp-063fb2cf56361b",
-      "title": "Meet Simran Kaur: The Minnesota student who maintained a 4.0 GPA, skipped sixth grade and won second plac - The Times of India",
-      "category": "Competition",
+      "id": "opp-029555ad7d49db",
+      "title": "Meet Kaushik Katta, the Indian-origin Florida high school student selected among 111 candidates from over - The Times of India",
+      "category": "Internship",
       "source": "The Times of India · via Google News",
-      "url": "https://news.google.com/rss/articles/CBMiigNBVV95cUxPRVBTUzNBZDN3WVNXbGdnNVpZWk9yRUxXVEtKNWdOa253T085bEUxOWRyby1pNFBNM1gyNFNZaFl3cTk3Z29WNS1BSWdXMUVNM3FYQTJRZHNfWXh3ZFhqTmtsc3B6bUNvNGZYUU1hMF9memhGZFhFVmkwTXBkRk55Tk5fR01DVHBNWTRET2hRN3JiZmticFJQZlJzVHNDZmdEWVlwNmFYWXlmNmRjRmhqaHJnQnpPREg3bm9xcFlDNHREQ1dHYkl0TEF2OTVoVDlsVGE0dDRUQnZlanQyejRJcFk1akdGcTZMX25QdWViNmlmYW9PT2RNbnBEZEZDdjZ1cHp2dkJsSGN2Ui1IWFVzOTA5em1XbTVIUUVZNWZjVGlfSm1EMVF1Y25WbFg4cThNdXI3OWJFODk2UXRDSE05Y3dta2d5ZzZoY2JQLWN4eUlDaWVvdmxMZEJ2TDZ1QWFRT1BMaHdBWk1MRlQxLUEwYmhqQkVqRjU4cFg5S2JWb1JIZ3FQV3ppZjZB0gGPA0FVX3lxTE9ub2ItQ3pMYWdfcmRramNBQzFrWlhKci1JcHd3SEl0Zk8wdXNOa1cxQUtDNFNMbnVHNlFXV1FVd0NXdGQ3RnJ4Y3dkZmJxaDA5SUhQX2h2cHRnbHdfbVVvSk1VampFUERPaGlrX2Y5OXZOb1RZQjZ6c2pDOVRaZGlhZFF6VVdtbndrdGZXSEtOUTJ0c0gxWHRKeXEyS3FkN0hLSGhKMXRndlBBTFVmQUdFTDZNXzhMaHI5MXpEZlhoM1hVZmNhX1kxQ1BrcXVYakl4eE9zYWV1VllOaFMxblM3bkhYY2tCN19WRm14bVhFdkxzLWtOb1FaZ3lzSXRqcnZSdDkta2pkMXZSNXdlWmgzbkZJMUMyRFg4R2NyVHlobzVwWUR6ZWdQdVJtWkYtVVBHRUpWQVZKdlB4MDZTcktGdnlNY3BTWmlEdHcwS09iamtBSXBqMzdYRXFCRklCN19UZmNhaHJZQndYSHFIbnpUb0NGQmdiU3ExUDk2VWxQWXFOQzhaUlRGYXhlckc3Yw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxQdUdVWUt2UkpKeUZ4azBOdGMtUVZQYXFkWjRKbFZxS3VUV1NIVWVxaGktdndBS2NtY2dzUVhMWDNmME00dko5VFlKR1hIdG5MZE5OV2FUcDVlQ0xuRHdfeXo4X3RQdlRuOTgtRWhWRnhHVXZfaDdMX2NUYnNZZVFfcjRSQXhwcWV0c0F6dHQ5TEplZkZOVU1aSUNHRVJneEkxUXIwZnNrV1BxWW5lc25YcDdQaWkwVmlvMXBONzJwNHUtWGR0cDdqVDZET0YtTFNSM05obnlwQm1CcEcwLUYtT2JGV2JLd3NFeEplazhGbV9tOXdOcFQyRFpCcF9VWDR3LWFKNWpxbW1BOW5KdXBGU3dHQlIyWGNDQVVjeUVqYjliYVhQRGU4b0hEVE1HUWFiMmZqeVRaWHpYd1lENzVqdGJNREE1cHI2UWtmSUFkbFp3ZWVPemNSRWQ2SjZIRTBQTi1JTnRRNWRIeUpFdzFFQ1BsR2RHME9BYlpCZNIBggNBVV95cUxPVjhZZ054TWt4REE5YkJpX1VSRW4wX1dXcTcxMkF4SE5oZjdmdWVHOTQ2Q3FMQWQ5bUJGdndrRU1ZVmpFTkxwTGJGZ0FNOTlKZXM5YW5EelQtUVJtLUc3VUJ0OEhYc0tlUGR6c3NiRk53dkQtRW5KUF82QUpjdXR1NWNJTjk2SVRrN2duVHVoNEoyUElkN1RQaDJPVzFGVHdZeTJxSUdPVnFnMV9TckY1ZW9KOWVDYzhWV2FyUlpQbEhRb21sY2lrX05VZ19neTd2TVdOSWViSE1WRXMxSW9yM1ZTSGhFUFlOUDdIX2ZhdEhtbnpmR3ZpQ1JCV0tRSVRtdEhnUDBfckZYa2F0VDZHZ2FyZ0k4QUxYOWVQSGlraXBOcm8zTEFlWWpRMlBHb1EzeGRELTAtUWR6ZGNmNms0TW1weHBmSlB2MzRKRGNmZm84Y0t6UWttZDJCNElBSWliUnpoRWIxVXRIYnF1WE05ZGpXZWl1eDN5ek40RlFLT2hHUQ?oc=5",
       "officialUrl": "https://timesofindia.indiatimes.com",
-      "published": "2026-12-20",
-      "summary": "Discovered by the daily Opportunity Agent search “Science fairs & exhibitions”. Open the linked report and then confirm the exact registration link, eligibility, age/class rules and deadline on the organiser's official website. Nothing here is a confirmed date.",
-      "matchScore": 23,
+      "published": "2026-12-22",
+      "summary": "Discovered by the daily Opportunity Agent search “High-school internships”. Open the linked report and then confirm the exact registration link, eligibility, age/class rules and deadline on the organiser's official website. Nothing here is a confirmed date.",
+      "matchScore": 28,
       "eligibility": "Save for later",
       "matchReasons": [
-        "Matches your interests: ai, science, innovation",
-        "Connects to your tracked profile: isef",
+        "Matches your interests: ai, research, engineering",
+        "Open to school students",
+        "High-school friendly",
         "Student opportunity",
         "India-relevant"
       ],
@@ -1937,13 +1940,48 @@
       ],
       "interestTags": [
         "ai",
-        "science",
-        "innovation"
+        "research",
+        "engineering"
       ],
       "action": "Keep for later or dismiss. No deadline is assumed until verified on the official source.",
       "priority": "Low",
       "status": "New",
-      "tags": "science, innovation, isef, project",
+      "tags": "internship, research, engineering",
+      "deadline": "Needs Verification",
+      "verification": "Needs Verification",
+      "lastVerified": "",
+      "formHint": "Open the official registration page and check the exact fields before applying."
+    },
+    {
+      "id": "opp-0952428ff98279",
+      "title": "Meet 3 Ahmedabad schoolboys who built a self-driving car and won India's first gold at World Robot... - Moneycontrol.com",
+      "category": "Competition",
+      "source": "Moneycontrol.com · via Google News",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNVFBJNk1TSXUzd3YyNGpJdW9LemF2NFBnNzlUQlJlQ0dpVzMwU3YwMkxOMkJwU0tJSGJRdWpRNVJDeUkyakpSRnoxM0doOFVhUEo2ZWgya3VkdGsyUVpSYjZWME9xc3hGM3l0Z0Q5cDZ4MGFWZ0lhYUo3N3hqbmZjWm04SjFmcmwxcldkZkg4endPanhkemJYdDF0cFJraGZwZXRrWktSR1BfcU5yTWtJckJDTkY4c20zTDBaMENGQXoySmtEb2FJQkdjeFhMSGNTdkh1V0I3TW9kZVlpbjl4MExjVVdHMUZKSDlZUWhkeDZqTXd5X0l1N2J5TTh3Nmg0WVdn0gGIAkFVX3lxTFBqaDY2WkkxdFF2WTJReERrQ0hTQTV4bTNMQ0NKVGVIQWNtdnJQM1NPbThJX0lOYlZZTzFpUXBrZHFPdjZtVFR3Y3d2WHFETnl3Vnd3Q1YwWERScWpNb3B6MFB5RmdfU0hlakU0Z1NjaHFpTjZ2MUdEMzZ5N3JNc0FiY1ladTk0bTRWdUc3cTRhMWRqQjZ3THZfSmctMXNiMFFuZ2dsUlNPenlqanJkSEF6VzJvM2c5aW1XeWVhX05qQ2o2X2d3bVBVTzZZV0ZlWjJGcTF4Z1RUSXlDMzZEVUx6WS1oRFlnMHdoMmpsVTBNN2xYaGFTd0RyNzR4TGRSRDI3S1kyb2hJVw?oc=5",
+      "officialUrl": "https://www.moneycontrol.com",
+      "published": "2026-12-17",
+      "summary": "Discovered by the daily Opportunity Agent search “Robotics competitions”. Open the linked report and then confirm the exact registration link, eligibility, age/class rules and deadline on the organiser's official website. Nothing here is a confirmed date.",
+      "matchScore": 18,
+      "eligibility": "Save for later",
+      "matchReasons": [
+        "Matches your interests: robotics, wro, ai, engineering",
+        "Connects to your tracked profile: wro",
+        "India-relevant"
+      ],
+      "blockers": [
+        "Looks like a news report rather than an open registration",
+        "Reports a past result — check the organiser site for the next cycle"
+      ],
+      "interestTags": [
+        "robotics",
+        "wro",
+        "ai",
+        "engineering"
+      ],
+      "action": "Keep for later or dismiss. No deadline is assumed until verified on the official source.",
+      "priority": "Low",
+      "status": "New",
+      "tags": "robotics, wro, engineering",
       "deadline": "Needs Verification",
       "verification": "Needs Verification",
       "lastVerified": "",
